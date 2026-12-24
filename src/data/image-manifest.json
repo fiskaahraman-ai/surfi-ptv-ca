@@ -1,0 +1,645 @@
+{
+ "two-men-watching-hockey-game-on-living-room-tv": {
+  "hero": true,
+  "widths": [
+   1280,
+   1600,
+   1920
+  ],
+  "width": 1920,
+  "height": 1080,
+  "phone": {
+   "widths": [
+    480,
+    720,
+    960
+   ],
+   "width": 960,
+   "height": 960
+  }
+ },
+ "family-of-three-watching-tv-on-light-blue-sofa": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "friends-cheering-and-pointing-at-tv-game-on-sofa": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "cabin-living-room-with-wide-windows-on-snowy-forest": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "cottage-room-with-window-seat-and-wooden-beams": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "woman-by-cabin-window-looking-at-snow-covered-trees": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "lone-skater-on-bright-indoor-ice-rink-with-red-line": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "youth-hockey-team-cheering-together-at-the-rink": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "white-wifi-router-with-antennas-on-wooden-desk": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "flat-tv-on-black-console-in-bright-living-room-with-sofa": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "hand-holding-tv-remote-pointed-at-screen-evening": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "tablet-keyboard-and-remote-on-desk-in-front-of-tv": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "flat-tv-on-wooden-slat-wall-above-media-console": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "tv-remote-with-scroll-wheel-and-app-buttons-close-up": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "living-room-with-tv-on-white-console-and-armchair": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "large-wall-tv-above-wooden-bench-in-bright-room": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "woman-with-glasses-reading-red-smartphone-on-sofa": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "young-man-on-blue-sofa-holding-phone-near-tv": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "man-in-grey-sweater-using-laptop-on-light-sofa": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "cozy-living-room-with-tv-remote-resting-on-grey-sofa": {
+  "widths": [
+   480,
+   800,
+   1000
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1000,
+  "height": 667
+ },
+ "wall-tv-above-floating-beige-cabinet-in-modern-living-room": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "hand-holding-smartphone-with-streaming-apps-in-front-of-tv": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "hands-typing-on-laptop-keyboard-indoors-in-natural-light": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "smartphone-in-focus-with-smart-tv-in-modern-living-room": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "silver-laptop-with-lit-screen-on-wooden-desk": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ],
+  "width": 1200,
+  "height": 800
+ },
+ "fire-tv-stick-find-search-get-player-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "fire-tv-stick-login-details-checklist-before-sign-in": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "android-tv-google-play-store-install-player-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "android-tv-xtream-login-fields-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "samsung-tizen-smart-hub-apps-search-install-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "samsung-tv-app-not-listed-fixes-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "lg-webos-content-store-apps-search-install-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "lg-tv-my-apps-launch-and-update-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "apple-tv-app-store-search-get-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "apple-tv-playlist-and-guide-loading-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "mag-box-settings-servers-portals-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "mag-box-portal-address-ethernet-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "iphone-app-store-search-get-open-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "iphone-wifi-versus-mobile-data-viewing-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "android-phone-google-play-search-install-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "android-phone-battery-saver-and-data-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "windows-vlc-media-open-network-stream-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "windows-pc-playlist-wont-load-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "mac-vlc-file-open-network-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "mac-vlc-playlist-and-audio-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "iptv-buffering-test-order-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "iptv-hockey-night-pre-game-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "cottage-iptv-before-you-drive-up-checklist": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ },
+ "cord-cutting-canada-four-week-plan-menu-path": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "ratio": [
+   1600,
+   840
+  ],
+  "width": 1280,
+  "height": 672
+ }
+}
