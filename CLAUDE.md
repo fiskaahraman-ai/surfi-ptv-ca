@@ -37,3 +37,6 @@
 - Pricing buttons: "Get started" (featured plan solid, others outline), no WhatsApp word or icon, still opens WhatsApp with the plan's message.
 - Every indexable page ends with a "More about <keyword>" block (src/components/KeepReading.jsx, link graph in src/data/related.js).
 - Docs: RESEARCH-SUMMARY.md, competitor-gap.md, keyword-map.md, internal-links.md, seo-keywords.md, snippets.md, price-research.md, image-sources.md; facts in C:\pr\aagent atoumiotn\research-notes\surfi-ptv-ca.md.
+
+## Deploy (2026-12-24)
+Deployed by file upload: `node scripts/vercel-deploy.mjs surfi-ptv-ca --files` (the Vercel GitHub link is missing). For updates: rebuild, run the gates, commit and push here, then `node scripts/vercel-deploy.mjs surfi-ptv-ca --files --redeploy`. A git push alone does not deploy.
